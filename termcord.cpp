@@ -52,7 +52,7 @@ int main () {
 	ifstream pas("pssdc.txt");
 
 	if (!pas || !usr) {
-		cout << "Welcome to Private Discord chat. This is where you can chat in Discord without data collection!\n";
+		cout << "Welcome to Termcord! This is where you can chat in Discord using the Terminal.\n";
 		string userName;
 		cout << "Type your new username: ";
 		cin >> userName;
